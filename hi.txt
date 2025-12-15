@@ -1,0 +1,3 @@
+approach for problem:
+
+small to large merging:
