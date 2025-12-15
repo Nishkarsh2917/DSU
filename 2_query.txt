@@ -1,2 +1,5 @@
 small to large merging.
 DSU.
+
+
+soln added and bug solved
