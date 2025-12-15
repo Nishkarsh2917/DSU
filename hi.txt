@@ -1,3 +1,3 @@
 approach for problem:
 
-content from main branch
+small to large merging and bug branch
